@@ -1,5 +1,9 @@
 # Changelog
 
+### v18.0.0 - TBA
+
+- Support for Laravel 13
+
 ### v17.0.0 - 2025-02-28
 
 - Support for Laravel 12

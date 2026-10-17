@@ -1,6 +1,6 @@
 {
     "name": "cartalyst/stripe-laravel",
-    "description": "Laravel 11 integration for the Cartalyst Stripe package.",
+    "description": "Laravel 13 integration for the Cartalyst Stripe package.",
     "keywords": [
         "php",
         "cartalyst",
@@ -18,7 +18,7 @@
     "require": {
         "php": "^8.3",
         "cartalyst/stripe": "^2.0",
-        "illuminate/support": "^12.0"
+        "illuminate/support": "^13.0"
     },
     "require-dev": {
         "cartalyst/php-cs-fixer-config": "^1.0",
@@ -42,7 +42,7 @@
     "extra": {
         "component": "implementation",
         "branch-alias": {
-            "dev-master": "17.0.x-dev"
+            "18.x-dev": "18.0.x-dev"
         },
         "laravel": {
             "providers": [
